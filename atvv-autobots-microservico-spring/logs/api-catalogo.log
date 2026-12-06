@@ -1,0 +1,18 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v2.6.3)
+
+2026-12-06 17:14:43.963  INFO 36132 --- [           main] c.a.catalogo.ApiCatalogoApplication      : Starting ApiCatalogoApplication using Java 21.0.13.1 on hugo-Vivobook-Go-E1504FA-E1504FA with PID 36132 (/home/hugo/Downloads/Pasta sem título/AV5-DEVWEB/atvv-autobots-microservico-spring/api-catalogo/target/classes started by hugo in /home/hugo/Downloads/Pasta sem título/AV5-DEVWEB/atvv-autobots-microservico-spring/api-catalogo)
+2026-12-06 17:14:43.967  INFO 36132 --- [           main] c.a.catalogo.ApiCatalogoApplication      : No active profile set, falling back to default profiles: default
+2026-12-06 17:14:45.207  INFO 36132 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+2026-12-06 17:14:45.226  INFO 36132 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06 17:14:45.227  INFO 36132 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-06 17:14:45.305  INFO 36132 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06 17:14:45.305  INFO 36132 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1246 ms
+2026-12-06 17:14:45.715  INFO 36132 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+2026-12-06 17:14:45.723  INFO 36132 --- [           main] c.a.catalogo.ApiCatalogoApplication      : Started ApiCatalogoApplication in 2.324 seconds (JVM running for 2.971)
